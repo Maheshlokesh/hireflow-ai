@@ -20,7 +20,7 @@ HireFlow AI helps companies conduct structured interviews in one place. HR teams
 
 ## Tech Stack
 
-- **Backend:** Java 21, Spring Boot 3, Spring Security, JWT, Spring Data JPA
+- **Backend:** Java 21, Spring Boot 4.2.1, Spring Security, JWT, Spring Data JPA
 - **Database:** PostgreSQL
 - **Frontend:** React
 - **DevOps:** Docker, Docker Compose, GitHub Actions
